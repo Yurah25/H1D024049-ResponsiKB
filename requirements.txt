@@ -1,0 +1,7 @@
+Flask
+numpy
+scipy
+scikit-fuzzy
+packaging
+networkx
+gunicorn
